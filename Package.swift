@@ -17,13 +17,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EZPush",
-            url: "https://sdk.ez-push.cloud/ios/sdk/3.6.2/EZPush.zip",
-            checksum: "9b8c016968ab4e5bede8d30932f5849797a9c31990f69757f9ae648aa4832726"
+            url: "https://sdk.ez-push.cloud/ios/sdk/3.7.0/EZPush.zip",
+            checksum: "615cfccf4ecb70b970e2a97502889e4a1bb9d80ba3035b40a8c812436902edbd"
         ),
         .binaryTarget(
             name: "EZPushCore",
-            url: "https://sdk.ez-push.cloud/ios/core/4.5.3/EZPushCore.zip",
-            checksum: "fe8b275a38ae7aec14ab894929be91766f305f47baa921147eaaa7b6caad83ad"
+            url: "https://sdk.ez-push.cloud/ios/core/4.7.0/EZPushCore.zip",
+            checksum: "dceb5bf5a8a321e63606b2578ef04b15bd1ab5e0ac8e554d5cf93a770653a50e"
         )
     ]
 )
