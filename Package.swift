@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EZPush",
-            url: "https://sdk.ez-push.cloud/ios/sdk/3.7.1/EZPush.zip",
-            checksum: "beff5b35188d9fe3a7d65071bbfed745e801e0f982e4c6d33f100bd9a0df6ffc"
+            url: "https://sdk.ez-push.cloud/ios/sdk/3.7.2/EZPush.zip",
+            checksum: "2d31ee219d39760d0ae786211f674d95b5d3f94cc02f494fe127f32adcf5ebc1"
         ),
         .binaryTarget(
             name: "EZPushCore",
