@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "EZPush",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -17,13 +17,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EZPush",
-            url: "https://sdk.ez-push.cloud/ios/sdk/3.7.2/EZPush.zip",
-            checksum: "2d31ee219d39760d0ae786211f674d95b5d3f94cc02f494fe127f32adcf5ebc1"
+            url: "https://sdk.ez-push.cloud/ios/sdk/4.0.0/EZPush.zip",
+            checksum: "04e59b106b9dcb3c583cdebe2602c1c42709796ba3f06184e72f184f932097a8"
         ),
         .binaryTarget(
             name: "EZPushCore",
-            url: "https://sdk.ez-push.cloud/ios/core/4.7.0/EZPushCore.zip",
-            checksum: "dceb5bf5a8a321e63606b2578ef04b15bd1ab5e0ac8e554d5cf93a770653a50e"
+            url: "https://sdk.ez-push.cloud/ios/core/6.0.1/EZPushCore.zip",
+            checksum: "835d7a13608157a0e0ac905111793d5bd528be8954806aeef63dbd799db15738"
         )
     ]
 )
